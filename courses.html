@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>الكورسات | STAT MASTER</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    right: 0;
+    top: 0;
+    background: #141414;
+    border-left: 1px solid #302719;
+    padding: 25px 18px;
+}
+
+.logo {
+    color: #d6ad55;
+    font-size: 23px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo small {
+    display: block;
+    color: #aaa;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.menu a {
+    display: block;
+    padding: 14px;
+    margin-bottom: 10px;
+    color: #ccc;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #382b16;
+    color: #e5bd68;
+}
+
+.main {
+    margin-right: 250px;
+    padding: 35px;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #e4bd68;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #aaa;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background: #151515;
+    border: 1px solid #302719;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    border-color: #d6ad55;
+}
+
+.course-image {
+    height: 150px;
+    background: linear-gradient(135deg, #493516, #17130c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+}
+
+.course-info {
+    padding: 20px;
+}
+
+.grade {
+    color: #e4bd68;
+    font-size: 12px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.course-info h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.course-info p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #e4bd68;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.course-btn {
+    display: block;
+    text-align: center;
+    background: #d6ad55;
+    color: #111;
+    padding: 11px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.course-btn:hover {
+    background: #f2d58a;
+}
+
+.note {
+    background: #151515;
+    border: 1px solid #302719;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 30px;
+    color: #aaa;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        border-left: none;
+        border-bottom: 1px solid #302719;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .menu {
+        display: flex;
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .menu a {
+        white-space: nowrap;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .main {
+        margin-right: 0;
+        padding: 18px;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="logo">
+        STAT MASTER
+        <small>أكاديمية الإحصاء والرياضيات</small>
+    </div>
+
+    <nav class="menu">
+
+        <a href="dashboard.html">🏠 الرئيسية</a>
+
+        <a href="courses.html" class="active">📚 كورساتي</a>
+
+        <a href="lessons.html">🎥 المحاضرات</a>
+
+        <a href="exams.html">📝 الامتحانات</a>
+
+        <a href="account.html">👤 حسابي</a>
+
+        <a href="index.html">🚪 الصفحة الرئيسية</a>
+
+    </nav>
+
+</aside>
+
+
+<main class="main">
+
+    <div class="header">
+
+        <h1>الكورسات التعليمية 📚</h1>
+
+        <p>
+            اختار الكورس المناسب لصفك وابدأ رحلة التفوق.
+        </p>
+
+    </div>
+
+
+    <section class="courses-grid">
+
+
+        <div class="course-card">
+
+            <div class="course-image">📊</div>
+
+            <div class="course-info">
+
+                <span class="grade">الصف الأول الثانوي</span>
+
+                <h2>أساسيات الإحصاء</h2>
+
+                <p>
+                    تعلم أساسيات الإحصاء وفهم القوانين
+                    مع أمثلة وتدريبات متنوعة.
+                </p>
+
+                <div class="price">
+                    السعر يحدد لاحقًا
+                </div>
+
+                <a href="#" class="course-btn">
+                    تفاصيل الكورس
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <div class="course-image">📈</div>
+
+            <div class="course-info">
+
+                <span class="grade">الصف الثاني الثانوي</span>
+
+                <h2>الإحصاء المتقدم</h2>
+
+                <p>
+                    شرح موضوعات المنهج وتطبيقات
+                    عملية على الأفكار المهمة.
+                </p>
+
+                <div class="price">
+                    السعر يحدد لاحقًا
+                </div>
+
+                <a href="#" class="course-btn">
+                    تفاصيل الكورس
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <div class="course-image">🎯</div>
+
+            <div class="course-info">
+
+                <span class="grade">الصف الثالث الثانوي</span>
+
+                <h2>مراجعة الإحصاء النهائية</h2>
+
+                <p>
+                    مراجعة شاملة وتدريبات مكثفة
+                    للاستعداد للامتحانات.
+                </p>
+
+                <div class="price">
+                    السعر يحدد لاحقًا
+                </div>
+
+                <a href="#" class="course-btn">
+                    تفاصيل الكورس
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+    <div class="note">
+
+        <h3>ابدأ رحلتك نحو التفوق 🎓</h3>
+
+        <p>
+            قريبًا ستتمكن من شراء الكورسات
+            ومشاهدة المحاضرات ومتابعة تقدمك.
+        </p>
+
+    </div>
+
+</main>
+
+</body>
+
+</html>
