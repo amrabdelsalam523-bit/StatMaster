@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>حسابك | STAT MASTER</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="auth-page"><a class="brand auth-brand" href="index.html">STAT <span>MASTER</span></a>
+<main class="auth-wrap panel">
+  <div class="section-head"><span class="eyebrow">أهلاً بيك</span><h1>حساب الطالب</h1><p>سجّل بياناتك للدخول إلى المنصة التجريبية.</p></div>
+  <div class="tabs"><button class="tab active" data-tab="login">تسجيل الدخول</button><button class="tab" data-tab="register">إنشاء حساب</button></div>
+  <form id="loginForm" class="form">
+    <label>البريد الإلكتروني<input type="email" id="loginEmail" required placeholder="name@example.com"></label>
+    <label>كلمة المرور<input type="password" id="loginPassword" required minlength="4" placeholder="كلمة المرور"></label>
+    <button class="btn full" type="submit">دخول</button>
+  </form>
+  <form id="registerForm" class="form hidden">
+    <label>الاسم بالكامل<input id="regName" required placeholder="اسم الطالب"></label>
+    <label>البريد الإلكتروني<input type="email" id="regEmail" required placeholder="name@example.com"></label>
+    <label>الصف الدراسي<select id="regGrade" required><option value="">اختر الصف</option><option>الأول الثانوي</option><option>الثاني الثانوي</option><option>الثالث الثانوي</option></select></label>
+    <label>كلمة المرور<input type="password" id="regPassword" minlength="4" required placeholder="4 أحرف على الأقل"></label>
+    <button class="btn full" type="submit">إنشاء الحساب</button>
+  </form>
+  <p id="authMessage" class="message" role="status"></p>
+  <p class="muted tiny">تنبيه: التسجيل هنا تجريبي على جهازك فقط، وليس نظام حسابات آمنًا أو متصلًا بقاعدة بيانات.</p>
+  <a class="back-link" href="index.html">← الرجوع للرئيسية</a>
+</main><script src="assets/js/app.js"></script></body></html>
